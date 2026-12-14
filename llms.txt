@@ -1,0 +1,20 @@
+# HTML und CSS — Grundlagen mit Übungen
+
+> HTML und CSS lernen mit deutschsprachigen Beispielen zu Seitenstruktur, Links, Bildern, Listen, Tabellen, Formularen, Multimedia und CSS-Layouts.
+
+Introductory HTML and CSS exercises in German. Follow the examples from basic markup to forms, multimedia and page layouts.
+
+Die Projektpflege ruht seit dem 26.01.2024.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/GrundlagenHTML_CSS/master/README.md)
+- [Seitenstruktur](https://github.com/adrianweidig/GrundlagenHTML_CSS/tree/master/01_Grundlagen)
+- [Verweise und Bilder](https://github.com/adrianweidig/GrundlagenHTML_CSS/tree/master/02_LinksUndBilder)
+- [Formulare](https://github.com/adrianweidig/GrundlagenHTML_CSS/tree/master/06_Formulare)
+- [Layouts](https://github.com/adrianweidig/GrundlagenHTML_CSS/tree/master/08_CSS_Layouts)
+- [Übungsaufgaben](https://github.com/adrianweidig/GrundlagenHTML_CSS/tree/master/%C3%9Cbungen)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/GrundlagenHTML_CSS/master/LICENSE)

@@ -1,8 +1,12 @@
-# HTML/CSS Grundlagenkurs 
+# HTML und CSS — Grundlagen mit Übungen
 
-> ab 26.01.2024 keine Änderungen mehr - aktueller Freeze-Zustand und keine weitere Bearbeitung
+> **Pflegestatus** · Die Projektpflege ruht seit dem 26.01.2024.
 
-# (Ab 26.01.2024 nicht mehr weiter bearbeitet)
+HTML und CSS lernen mit deutschsprachigen Beispielen zu Seitenstruktur, Links, Bildern, Listen, Tabellen, Formularen, Multimedia und CSS-Layouts.
+
+**English** · Introductory HTML and CSS exercises in German. Follow the examples from basic markup to forms, multimedia and page layouts.
+
+[Seitenstruktur](01_Grundlagen) · [Verweise und Bilder](02_LinksUndBilder) · [Formulare](06_Formulare) · [llms.txt](llms.txt)
 
 Git-Repo dient zum Abgleich eigener Lösungen und zukünftiger Wiederholung und persönlicher Retrospektive.
 
